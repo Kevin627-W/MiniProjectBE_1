@@ -1,2 +1,5 @@
-# MiniProjectBE_1
-# MiniProjectBE_1
+#Proyek Konversi mata uang
+#Nama Kelompok:
+#Timo meres
+#Joshua Jordan Jeblo
+#Tjiu, Kevin Wijaya
